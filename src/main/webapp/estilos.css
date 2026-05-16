@@ -1,0 +1,213 @@
+/* Importación de fuentes para el estilo editorial */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --fondo-salmon: #f5e1c6; 
+    --texto-oscuro: #1a1a1a;
+    --acento-arqueologia: #8d6e63;
+    --naranja-editorial: #e67e22;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fdf8f2;
+    color: var(--texto-oscuro);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Encabezado Principal */
+header {
+    background-color: var(--fondo-salmon);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dcc6ab;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin: 0;
+    color: var(--texto-oscuro);
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+header p {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+/* Navegación Sticky */
+nav {
+    background-color: var(--fondo-salmon);
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    border-bottom: 2px solid var(--texto-oscuro);
+}
+
+nav a {
+    color: var(--texto-oscuro);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--naranja-editorial);
+}
+
+/* Contenedor Principal */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 2px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+/* Títulos y Secciones */
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--texto-oscuro);
+    margin-bottom: 25px;
+    border-bottom: 4px solid var(--naranja-editorial);
+    display: inline-block;
+}
+
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--acento-arqueologia);
+    margin-top: 35px;
+}
+
+/* Tabla de Horarios */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th {
+    background-color: var(--texto-oscuro);
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+/* Estilo de Imágenes */
+.museo-img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 2px;
+    margin: 20px 0;
+    display: block;
+}
+
+/*Galería */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.galeria-item {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #eee;
+    text-align: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.galeria-item:hover {
+    transform: translateY(-5px);
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    display: block; 
+}
+
+.galeria-item p {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 0;
+    color: var(--texto-oscuro);
+}
+
+.galeria-item .info {
+    font-size: 0.85rem;
+    color: #666;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Mapa y Formulario */
+.mapa-container {
+    border: 1px solid #ddd;
+    padding: 8px;
+    background: #f9f9f9;
+    margin-top: 20px;
+}
+
+.formulario-seccion {
+    background-color: #fdf8f2;
+    padding: 30px;
+    border-top: 4px solid var(--texto-oscuro);
+    margin-top: 40px;
+}
+
+.btn-evaluar {
+    background-color: var(--texto-oscuro);
+    color: white;
+    padding: 12px 35px;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-evaluar:hover {
+    background-color: var(--naranja-editorial);
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    header h1 { font-size: 2.5rem; }
+    .container { padding: 20px; }
+    nav a { margin: 0 10px; font-size: 0.75rem; }
+}
